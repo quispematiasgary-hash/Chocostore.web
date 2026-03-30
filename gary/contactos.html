@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoStore - Contactos</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body style="background-color:#f3e2c7;">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color:#c89b5b;">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="index.html">ChocoStore</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link text-white" href="index.html">Inicio</a>
+        <a class="nav-link text-white" href="quienessomos.html">Quienes Somos</a>
+        <a class="nav-link text-white" href="galeria.html">Galería</a>
+        <a class="nav-link text-white" href="servicios.html">Servicios</a>
+        <a class="nav-link text-white" href="blog.html">Blog</a>
+        <a class="nav-link text-white active" href="contactos.html">Contactos</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="container-fluid d-flex align-items-center justify-content-center text-center text-white"
+     style="
+     background-image: linear-gradient(rgba(90,46,15,0.7), rgba(90,46,15,0.7)), 
+     url('img/choco1.png');
+     background-size: cover;
+     background-position: center;
+     height: 300px;
+     ">
+    <div>
+        <h1 class="display-4 fw-bold">Contáctanos</h1>
+        <p class="lead">Estamos para ayudarte</p>
+    </div>
+</div>
+<!-- SECCIÓN PRINCIPAL -->
+<div class="container my-5">
+  <div class="row justify-content-center g-4">
+
+    <!-- FORMULARIO -->
+    <div class="col-lg-6">
+      <div class="card shadow-lg border-0 rounded-4 p-4 h-100">
+
+        <h4 class="text-center mb-4 fw-bold" style="color:#5a2e0f;">
+          Crear Cuenta 
+        </h4>
+
+        <form>
+
+          <!-- DATOS -->
+          <h6 class="fw-bold mb-3" style="color:#c89b5b;">Datos Personales</h6>
+
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input type="text" class="form-control" placeholder="Nombre completo" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <input type="email" class="form-control" placeholder="Correo electrónico" required>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <input type="number" class="form-control" placeholder="Teléfono">
+          </div>
+
+          <!-- DIRECCIÓN -->
+          <h6 class="fw-bold mt-4 mb-3" style="color:#c89b5b;">Dirección</h6>
+
+          <div class="row">
+            <div class="col-md-4 mb-3">
+              <input type="text" class="form-control" placeholder="Ciudad">
+            </div>
+            <div class="col-md-4 mb-3">
+              <input type="text" class="form-control" placeholder="Zona">
+            </div>
+            <div class="col-md-4 mb-3">
+              <input type="text" class="form-control" placeholder="Código Postal">
+            </div>
+          </div>
+
+          <!-- CUENTA -->
+          <h6 class="fw-bold mt-4 mb-3" style="color:#c89b5b;">Cuenta</h6>
+
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input type="text" class="form-control" placeholder="Usuario" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <input type="password" class="form-control" placeholder="Contraseña" required>
+            </div>
+          </div>
+
+          <!-- PREFERENCIAS -->
+          <h6 class="fw-bold mt-4 mb-3" style="color:#c89b5b;">Preferencias</h6>
+
+          <div class="d-flex flex-wrap gap-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox">
+              <label class="form-check-label">Chocolate Negro</label>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox">
+              <label class="form-check-label">Chocolate con Leche</label>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox">
+              <label class="form-check-label">Bombones</label>
+            </div>
+          </div>
+
+          <!-- GENERO -->
+          <div class="mt-4">
+            <label class="fw-semibold mb-2">Género:</label><br>
+
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="g">
+              <label class="form-check-label">Hombre</label>
+            </div>
+
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="g">
+              <label class="form-check-label">Mujer</label>
+            </div>
+          </div>
+
+          <!-- BOTONES -->
+          <div class="text-center mt-4">
+            <button type="submit" class="btn px-4 me-2"
+              style="background-color:#5a2e0f; color:white;">
+              Registrarse
+            </button>
+
+            <button type="reset" class="btn px-4"
+              style="background-color:#c89b5b; color:white;">
+              Limpiar
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+    <!-- INFO + MAPA -->
+    <div class="col-lg-6 d-flex flex-column">
+
+      <!-- INFO -->
+      <div class="card border-0 shadow-lg p-4 mb-4">
+
+        <h4 style="color:#5a2e0f;">Información</h4>
+
+        <p class="mb-3">
+          Contáctanos para pedidos o consultas sobre nuestros chocolates artesanales.
+        </p>
+
+        <ul class="list-unstyled">
+          <li class="mb-2"> +591 71234567</li>
+          <li class="mb-2"> chocostore@gmail.com</li>
+          <li> La Paz, Bolivia</li>
+        </ul>
+
+        <div class="mt-3">
+          <a href="https://wa.me/59171234567" target="_blank"
+             class="btn btn-sm me-2" style="background-color:#25D366; color:white;">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+
+          <a href="mailto:chocostore@gmail.com" target="_blank"
+             class="btn btn-sm me-2" style="background-color:#EA4335; color:white;">
+            <i class="bi bi-envelope"></i>
+          </a>
+
+          <a href="https://facebook.com" target="_blank"
+             class="btn btn-sm" style="background-color:#1877F2; color:white;">
+            <i class="bi bi-facebook"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- MAPA -->
+      <div class="ratio ratio-16x9 shadow rounded">
+        <iframe 
+          src="https://www.google.com/maps?q=La+Paz+Bolivia&output=embed"
+          style="border:0;">
+        </iframe>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer style="background-color:#5a2e0f;" class="text-white pt-4">
+
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold">ChocoStore</h5>
+                <p>Chocolate artesanal con amor y tradición.</p>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5>Enlaces</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Inicio</a></li>
+                    <li><a href="galeria.html" class="text-white text-decoration-none">Galería</a></li>
+                    <li><a href="servicios.html" class="text-white text-decoration-none">Servicios</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5>Síguenos</h5>
+
+                <a href="https://facebook.com/" target="_blank" class="text-white me-3 fs-4">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="https://instagram.com/" target="_blank" class="text-white me-3 fs-4">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/59171234567" target="_blank" class="text-white me-3 fs-4">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="text-center py-3 mt-3" style="background-color:#3e1f08;">
+        © 2026 ChocoStore
+    </div>
+
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

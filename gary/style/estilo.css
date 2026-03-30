@@ -1,0 +1,23 @@
+body {
+            background-color: #9aaf20;
+        }
+
+        .hero {
+            background-color: white;
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        .card {
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-custom {
+            border-radius: 25px;
+            font-weight: bold;
+        }
